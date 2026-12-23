@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "alphamod",
+  "version": "${version}",
+  "name": "AlphaMod",
+  "description": "Camera, film, photographs and binoculars for Minecraft.",
+  "authors": ["AlphaMod Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.alphamod.AlphaMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

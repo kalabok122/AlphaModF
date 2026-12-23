@@ -1,0 +1,1 @@
+Place camera.png, film.png, photo.png and binoculars.png here (16x16 or 32x32 pixel art recommended).\n

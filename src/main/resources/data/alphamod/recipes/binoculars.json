@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["C C", " G ", "C C"],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "G": { "item": "minecraft:glass_pane" }
+  },
+  "result": { "item": "alphamod:binoculars", "count": 1 }
+}
